@@ -1,0 +1,19 @@
+{
+    "translation": {
+        "header.jobTitle": "Développeur Front-end / Full Stack",
+        "header.photoAlt": "Photo de profil",
+        "header.presentation": "18 ans d'expérience dans le développement web (25% back-end - 75% front-end), dont 9 ans sur Salesforce Commerce Cloud ",
+        "tabs.skills": "Compétences",
+        "tabs.experiences": "Expériences",
+        "tabs.education": "Formation",
+        "tabs.languages": "Langues",
+        "tabs.hobbies": "Loisirs",
+        "experiences.missions.title": "Missions",
+        "experiences.mode.title": "Mode d'intervention :",
+        "experiences.platforms.primary.title": "Plateformes principales :",
+        "experiences.platforms.secondary.title": "Plateformes secondaires :",
+        "experiences.clients.title": "Clients :",
+        "languages.title": "Langues",
+        "hobbies.title": "Loisirs"
+    }
+}
